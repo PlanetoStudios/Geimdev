@@ -1,5 +1,5 @@
 // Geimdev Simulator: deixa o jogo funcionando sem internet
-const CACHE = 'geimdev-v1';
+const CACHE = 'geimdev-v2';
 const FILES = ['./', './index.html', './manifest.json', './nunito-700.woff2', './nunito-900.woff2', './jersey-15.woff2', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
